@@ -1,0 +1,24 @@
+{
+  "hospital_name": "UNI Hospital",
+  "notice": "Starter sample data. Replace with information verified by UNI Hospital before public use.",
+  "departments": [
+    "General Medicine",
+    "Emergency Care",
+    "Paediatrics",
+    "Orthopaedics",
+    "Gynaecology",
+    "Dermatology"
+  ],
+  "faqs": {
+    "appointments": "For appointments, contact the hospital reception or visit the official appointment desk.",
+    "medical_reports": "For test reports, contact the hospital laboratory or reception with your patient registration details.",
+    "visiting_hours": "Visiting hours have not been confirmed. Please contact reception for the latest timings.",
+    "consultation_fees": "Consultation fees have not been provided. Please confirm the current fees with reception.",
+    "emergency": "For a medical emergency in India, call 112 or go to the nearest emergency department."
+  },
+  "contact": {
+    "phone": "Add verified hospital phone number here",
+    "address": "Add verified hospital address here",
+    "website": "Add official hospital website here"
+  }
+}
